@@ -1,0 +1,52 @@
+SMART BATTERY MONITOR – PROJECT NOTES
+
+Project Name: Smart Battery Monitor using ESP32
+
+Components Used:
+1. ESP32 
+2. DHT22 Temperature Sensor
+3. Potentiometer (Battery Voltage Simulation)
+4. RGB LED (Common cathode)
+5. Buzzer
+6. Resistors
+
+GPIO Connections:
+- Potentiometer: GPIO34
+- DHT22: GPIO15
+- Red LED: GPIO27
+- Green LED: GPIO25
+- yellow LED: GPIO26
+- Buzzer: GPIO13
+
+Voltage Calculation:
+Voltage = (ADC Reading / 4095) × 15.0
+
+R1 = 100 kΩ
+R2 = 22 kΩ
+
+Voltage divider formula:
+Vout = Vin × R2 / (R1 + R2)
+
+At maximum input voltage of 15 V:
+Vout = 15 × 22 / (100 + 22)
+Vout = 2.705 V
+
+Since 2.705 V is less than 3.3 V,
+the voltage divider keeps the ESP32 ADC
+input within its specified voltage limit.
+
+
+Battery Status:
+- GOOD: Voltage >= 12.4V
+- LOW: Voltage >= 11.8V and < 12.4V
+- CRITICAL: Voltage < 11.8V
+- OVERHEAT: Temperature > 45°C
+
+Serial Monitor:
+Readings are displayed every 2 seconds.
+
+Simulation Platform:
+Wokwi – ESP32 Simulator
+
+Note:
+RGB LED is used instead of three individual LEDs. Yellow is produced by combining red and green.

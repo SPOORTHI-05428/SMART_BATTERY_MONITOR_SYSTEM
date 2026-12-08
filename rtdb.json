@@ -1,0 +1,133 @@
+{
+  "devices": {
+    "1RN24CI415": {
+      "history": {
+        "-P8BSjdoUZTc0UWhk0kP": {
+          "status": "CRITICAL",
+          "temperature": 6.1,
+          "voltage": 8.83
+        },
+        "-P8BSmAzb-lVUuCxEp6S": {
+          "status": "CRITICAL",
+          "temperature": 6.1,
+          "voltage": 8.83
+        },
+        "-P8EPYnU1j5sKCFSoQIx": {
+          "status": "CRITICAL",
+          "temperature": 6.1,
+          "voltage": 0
+        },
+        "-P8EPcrDW0UOXPzOoyLG": {
+          "status": "GOOD",
+          "temperature": 6.1,
+          "voltage": 15
+        },
+        "-P8EPjWp9UFBwocxaFab": {
+          "status": "OVERHEAT",
+          "temperature": 80,
+          "voltage": 0
+        },
+        "-P8GI4pKgdw3urt_HBJw": {
+          "status": "CRITICAL",
+          "temperature": 6.1,
+          "voltage": 0
+        },
+        "-P8GI7UJf7qo3zB2BCKt": {
+          "status": "CRITICAL",
+          "temperature": 6.1,
+          "voltage": 0
+        },
+        "-P8GIA5ofU3rqd_UOw6y": {
+          "status": "GOOD",
+          "temperature": 6.1,
+          "voltage": 14.88
+        },
+        "-P8GIDGWkSsAVbiXHwRJ": {
+          "status": "OVERHEAT",
+          "temperature": 58.2,
+          "voltage": 15
+        },
+        "-P8GIFsZx0O7j250RRfl": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIIU7HoDx85EAT1RV": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIL9GEZ9q6apaUgto": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GINld0ltiKCclhFYj": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIQYTaAMv0tU6a47Z": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIT9kPp-OZBFbeJfB": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIVjpJzLFrNSbdGDl": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIYOn0y4i1OUC52vb": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GI_z4uunneHDKTJJo": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIcYcmdrwu_mSE6xK": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIfHzu1auLcfDa7Lh": {
+          "status": "GOOD",
+          "temperature": 4.6,
+          "voltage": 15
+        },
+        "-P8GIsVVF48lNUoVSSBI": {
+          "status": "OVERHEAT",
+          "temperature": 53.1,
+          "voltage": 15
+        },
+        "-P8GIvBYihouOciX6za1": {
+          "status": "GOOD",
+          "temperature": 43.7,
+          "voltage": 15
+        },
+        "-P8GJN6cUxJzuS4hywkl": {
+          "status": "GOOD",
+          "temperature": 43.7,
+          "voltage": 15
+        },
+        "-P8GJQ3HAsfHom8jdHLd": {
+          "status": "GOOD",
+          "temperature": 43.7,
+          "voltage": 15
+        }
+      },
+      "latest": {
+        "status": "GOOD",
+        "temperature": 43.7,
+        "voltage": 15
+      }
+    }
+  }
+}

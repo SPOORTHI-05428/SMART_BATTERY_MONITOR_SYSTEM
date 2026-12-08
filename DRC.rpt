@@ -1,0 +1,54 @@
+** Drc report for Smart_Battery_Monitor.kicad_pcb **
+** Created on 2026-12-08T01:45:14 **
+** Report includes: Errors, Warnings **
+
+** Found 9 DRC violations **
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0908 mm)
+    Rule: Silkscreen off pads; warning
+    @(117.7300 mm, 87.5000 mm): Circle of D3 on F.Silkscreen
+    @(116.4600 mm, 87.5000 mm): PTH pad 1 [Net-(BZ1--)] of D3
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0908 mm)
+    Rule: Silkscreen off pads; warning
+    @(100.7300 mm, 87.5000 mm): Circle of D1 on F.Silkscreen
+    @(99.4600 mm, 87.5000 mm): PTH pad 1 [Net-(BZ1--)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0908 mm)
+    Rule: Silkscreen off pads; warning
+    @(109.2300 mm, 87.5000 mm): Circle of D2 on F.Silkscreen
+    @(107.9600 mm, 87.5000 mm): PTH pad 1 [Net-(BZ1--)] of D2
+[silk_overlap]: Silkscreen clearance (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: Silkscreen off pads; warning
+    @(118.4900 mm, 126.8800 mm): Segment of J2 on F.Silkscreen
+    @(124.8400 mm, 125.5000 mm): Track [/DHT] on F.Cu, length 5.6569 mm
+[silk_overlap]: Silkscreen clearance (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: Silkscreen off pads; warning
+    @(118.4900 mm, 124.1200 mm): Segment of J2 on F.Silkscreen
+    @(126.0000 mm, 119.0400 mm): Track [Net-(J2-Pin_7)] on F.Cu, length 9.1358 mm
+[silk_overlap]: Silkscreen clearance (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: Silkscreen off pads; warning
+    @(118.4900 mm, 124.1200 mm): Segment of J2 on F.Silkscreen
+    @(115.0000 mm, 110.5800 mm): Track [Net-(J2-Pin_6)] on F.Cu, length 21.1001 mm
+[silk_overlap]: Silkscreen clearance (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: Silkscreen off pads; warning
+    @(118.4900 mm, 124.1200 mm): Segment of J2 on F.Silkscreen
+    @(112.0000 mm, 110.1200 mm): Track [Net-(J2-Pin_5)] on F.Cu, length 21.7506 mm
+[silk_overlap]: Silkscreen clearance (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: Silkscreen off pads; warning
+    @(118.4900 mm, 124.1200 mm): Segment of J2 on F.Silkscreen
+    @(110.8000 mm, 114.0000 mm): Track [/VSENSE] on F.Cu, length 16.2635 mm
+[silk_overlap]: Silkscreen clearance (rule 'Silkscreen off pads' clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: Silkscreen off pads; warning
+    @(139.8800 mm, 92.8100 mm): Segment of J3 on F.Silkscreen
+    @(142.0400 mm, 91.5400 mm): Track [/DHT] on F.Cu, length 3.5400 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
